@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viblo - Viral Content</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- Top Banner -->
+    <div class="top-banner text-center py-2">
+        <small class="fw-medium text-white">Limited time: Annual Plan <a href="#"
+                class="text-white text-decoration-underline">50% OFF</a></small>
+    </div>
+    <section class="hero-section position-relative overflow-hidden">
+        <div class="graphic-container">
+
+            <div class="pos-wrapper pos-center">
+                <svg class="svg-track">
+                    <circle cx="300" cy="300" r="299" class="track-circle" />
+                </svg>
+                <div class="rotator reverse">
+                    <div class="dot-wrapper d-1" style="position: absolute; width: 100%; height: 100%;">
+                        <div class="dot"></div>
+                    </div>
+                    <div class="dot-wrapper d-2" style="position: absolute; width: 100%; height: 100%;">
+                        <div class="dot"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pos-wrapper pos-top-left">
+                <svg class="svg-track">
+                    <circle cx="300" cy="300" r="299" class="track-circle" />
+                </svg>
+                <div class="rotator">
+                    <div class="dot-wrapper d-3" style="position: absolute; width: 100%; height: 100%;">
+                        <div class="dot"></div>
+                    </div>
+                    <div class="dot-wrapper d-4" style="position: absolute; width: 100%; height: 100%;">
+                        <div class="dot"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pos-wrapper pos-top-right">
+                <svg class="svg-track">
+                    <circle cx="300" cy="300" r="299" class="track-circle" />
+                </svg>
+                <div class="rotator reverse">
+                    <div class="dot-wrapper d-5" style="position: absolute; width: 100%; height: 100%;">
+                        <div class="dot"></div>
+                    </div>
+                    <div class="dot-wrapper d-6" style="position: absolute; width: 100%; height: 100%;">
+                        <div class="dot"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pos-wrapper pos-bottom">
+                <svg class="svg-track">
+                    <circle cx="300" cy="300" r="299" class="track-circle" />
+                </svg>
+                <div class="rotator">
+                    <div class="dot-wrapper d-7" style="position: absolute; width: 100%; height: 100%;">
+                        <div class="dot"></div>
+                    </div>
+                    <div class="dot-wrapper d-8" style="position: absolute; width: 100%; height: 100%;">
+                        <div class="dot"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="container-fluid position-relative z-2">
+            <div class="col-xxl-8 col-sm-11 mx-auto">
+                <nav class="navbar navbar-expand-lg viblo-nav mx-auto">
+                    <div class="container-fluid px-2">
+                        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#">
+                            <div class="brand-icon"><img src="./assets/images/viblo-logo.webp" alt="Logo"></div>
+                        </a>
+
+                        <!-- IMPORTANT: data-bs-toggle hata diya hai, onclick lagaya hai -->
+                        <button class="navbar-toggler" type="button" onclick="toggleMenu()">
+                            <div class="toggle-icon">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </button>
+
+                        <div class="collapse navbar-collapse justify-content-center" id="customMenu">
+                            <ul class="navbar-nav text-center">
+                                <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                                <li class="nav-item"><a class="nav-link" href="#feature">Features</a></li>
+                                <li class="nav-item"><a class="nav-link" href="#review">Reviews</a></li>
+                                <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+                            </ul>
+                            <div class="d-flex d-lg-none flex-column gap-3 mt-4 px-3">
+                                <a href="signin.html" class="btn btn-primary secondary-btn w-100 sm">Login</a>
+                                <a href="signup.html" class="btn btn-primary w-100 sm">Try Viblo</a>
+                            </div>
+                        </div>
+
+                        <div class="d-none d-lg-flex align-items-center gap-2">
+                            <a href="signin.html" class="btn btn-primary secondary-btn sm">Login</a>
+                            <a href="signup.html" class="btn btn-primary sm">Try Viblo</a>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+
+            <!-- Hero Content -->
+            <div class="text-center pt-4 content-wrapper">
+                <div class="d-flex justify-content-center align-items-center gap-2 mb-5 fade-in-up">
+                    <img src="./assets/images/profile-elip.webp" alt="">
+                </div>
+
+                <!-- Headlines -->
+                <h1 class="hero-title">
+                    CREATE VIRAL <br>
+                    FACELESS CONTENT <br>
+                    IN SECONDS
+                </h1>
+                <p class="hero-para">
+                    Faceless content made simple, auto-clip videos, generate voice and captions <br> with AI, edit
+                    quickly
+                    and export ready-to-post.
+                </p>
+
+                <!-- CTA Button -->
+                <a href="signup.html" class="btn btn-primary btn-lg">
+                    Start Free — Build Your First Faceless Video
+                </a>
+                <div class="platforms text-uppercase">
+                    <p class="mb-3"> Supported Platform</p>
+                    <div class="d-flex justify-content-center gap-4 align-items-center platform-icons">
+                        <img src="./assets/images/hero-social.webp" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid img-p-0">
+            <div class="col-lg-11 mx-auto">
+                <div class="video-showcase">
+                    <img src="./assets/images/hero-img-alter.webp" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="./assets/js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Old JS animation removed - SVG animateMotion handles animation natively -->
+</body>
+
+</html>
